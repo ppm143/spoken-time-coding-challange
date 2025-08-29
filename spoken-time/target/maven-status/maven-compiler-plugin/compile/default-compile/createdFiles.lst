@@ -1,0 +1,9 @@
+com/example/spokentime/service/strategy/TimeConversionStrategy.class
+com/example/spokentime/service/strategy/ExactHourStrategy.class
+com/example/spokentime/service/strategy/PastMinutesStrategy.class
+com/example/spokentime/factory/StrategyFactory.class
+com/example/spokentime/SpokenTimeApp.class
+com/example/spokentime/util/TimeConstants.class
+com/example/spokentime/model/TimeInput.class
+com/example/spokentime/service/strategy/ToNextHourStrategy.class
+com/example/spokentime/util/NumberToWordsUtil.class

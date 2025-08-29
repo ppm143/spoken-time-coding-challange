@@ -1,0 +1,9 @@
+/Users/parth.p/Downloads/spoken-time-java8/src/main/java/com/example/spokentime/SpokenTimeApp.java
+/Users/parth.p/Downloads/spoken-time-java8/src/main/java/com/example/spokentime/factory/StrategyFactory.java
+/Users/parth.p/Downloads/spoken-time-java8/src/main/java/com/example/spokentime/model/TimeInput.java
+/Users/parth.p/Downloads/spoken-time-java8/src/main/java/com/example/spokentime/service/strategy/ExactHourStrategy.java
+/Users/parth.p/Downloads/spoken-time-java8/src/main/java/com/example/spokentime/service/strategy/PastMinutesStrategy.java
+/Users/parth.p/Downloads/spoken-time-java8/src/main/java/com/example/spokentime/service/strategy/TimeConversionStrategy.java
+/Users/parth.p/Downloads/spoken-time-java8/src/main/java/com/example/spokentime/service/strategy/ToNextHourStrategy.java
+/Users/parth.p/Downloads/spoken-time-java8/src/main/java/com/example/spokentime/util/NumberToWordsUtil.java
+/Users/parth.p/Downloads/spoken-time-java8/src/main/java/com/example/spokentime/util/TimeConstants.java
